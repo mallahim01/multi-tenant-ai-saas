@@ -1,8 +1,6 @@
 # Multi-Tenant AI SaaS Starter
 
-A small FastAPI portfolio project that demonstrates how a multi-tenant AI SaaS backend can structure tenant-based API access, tenant-specific AI configuration, usage tracking, request logging, and simple admin controls.
-
-This is intentionally not a production system. It uses API key headers, SQLite, and a compact service structure so the core architecture is easy to inspect and run locally.
+FastAPI project that demonstrates how a multi-tenant AI SaaS backend can structure tenant-based API access, tenant-specific AI configuration, usage tracking, request logging, and simple admin controls.
 
 ## Why Multi-Tenant AI SaaS Architecture Matters
 
